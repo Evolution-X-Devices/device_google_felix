@@ -53,6 +53,11 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace(' && property:ro.debuggable=0', ''),
     'vendor/etc/init/init.storage.rc': blob_fixup()
         .regex_replace('ro.build.type=userdebug', 'ro.debuggable=1'),
+    'vendor/lib64/hw/fingerprint.fpc.so': blob_fixup()
+        .binary_regex_replace(
+            b'\x68\x56\x40\xf9\x21\x00\x80\x52\x39\x00\x80\x52\x00\x1d\x40\xf9',
+            b'\x68\x56\x40\xf9\xe1\x03\x1f\x2a\x39\x00\x80\x52\x00\x1d\x40\xf9',
+        ),
 }  # fmt: skip
 
 extract_fns: extract_fns_user_type = {
