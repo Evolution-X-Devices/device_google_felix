@@ -5,7 +5,7 @@
 -->
 <resources>
     <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3">使用指紋解鎖功能時產生的圖像會做為系統更新指紋模型的依據。系統不會儲存建立指紋模型時使用的圖像，只會將指紋模型安全儲存在手機上，而且絕對不會傳送至他處。整個處理過程都是在手機上進行，安全有保障。</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3">使用指紋解鎖功能時產生的圖像，會做為系統更新指紋模型的依據。建立模型所需的影像一律不會留存，指紋模型則會安全儲存在手機內，絕不外洩。整個處理過程都是在手機上進行，安全有保障。</string>
 
     <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_3">孩子使用指紋解鎖功能時產生的圖像會做為系統更新指紋模型的依據。系統絕不會儲存建立孩子指紋模型時使用的圖像，只會將指紋模型安全儲存在手機上，而且絕對不會傳送至他處。整個處理過程都是在手機上進行，安全有保障。</string>

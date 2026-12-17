@@ -33,6 +33,7 @@ PRODUCT_PACKAGES += \
     LargeScreenConfigOverlay \
     LargeScreenSettingsProviderOverlay \
     PixelNfcOverlayFelix \
+    PixelUwbOverlayF10Felix \
     PixelWifiOverlay2023_midyear_F10 \
     SafetyRegulatoryInfoOverlayProductFelix \
     SettingsGoogleOverlayFelix \

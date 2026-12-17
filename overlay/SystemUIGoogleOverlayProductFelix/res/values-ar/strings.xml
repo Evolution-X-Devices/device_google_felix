@@ -5,5 +5,5 @@
 -->
 <resources>
     <!-- Message shown when the system-provided fingerprint dialog is shown, asking for authentication -->
-    <string name="fingerprint_dialog_touch_sensor">المس أداة استشعار بصمة الإصبع بخفة.</string>
+    <string name="fingerprint_dialog_touch_sensor">يُرجى لمس أداة استشعار بصمة الإصبع بخفة</string>
 </resources>
